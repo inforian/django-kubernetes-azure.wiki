@@ -2,6 +2,8 @@
 
   [image](https://lh3.googleusercontent.com/W287N5NQTrFbBA9VXRRW5qs7K4kgvHsNoJ2J4hNmX-VgfOvH8fhcxPu5TEFidEWXVBfBf34L6SoCnsQ1DM3xPmLIdAJtR7OcOKBbPYQiONtt1HsvHoTk9j0q03JDYUCqI9XF3bAx) comes here
 
+- In my project I'll uue Docker container images and Kubernetes to help my Django webapp achieve these architectural goals.
+
 - A container image is a lightweight, stand-alone, executable package of a piece of software that includes everything needed to run it: code, runtime, system tools, system libraries, settings. Available for both Linux and Windows based apps, containerized software will always run the same, regardless of the environment. Containers isolate software from its surroundings, for example differences between development and staging environments and help reduce conflicts between teams running different software on the same infrastructure. 
 
   [image](https://www.docker.com/sites/default/files/Package%20software%40x2.png) comes here 
