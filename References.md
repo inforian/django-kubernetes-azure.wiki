@@ -1,2 +1,4 @@
 - https://www.docker.com/what-container
 - https://dzone.com/articles/why-container-based-deployment-is-preferred-for-mi
+- https://harishnarayanan.org/writing/kubernetes-django/
+- https://techbeacon.com/essential-guide-software-containers-application-development
