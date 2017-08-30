@@ -1,1 +1,2 @@
-pass
+- https://www.docker.com/what-container
+- https://dzone.com/articles/why-container-based-deployment-is-preferred-for-mi
